@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">CompassEd</string>
+    <string name="brand_subtitle">Career Roadmaps</string>
+    <string name="student_name">Maya Patel</string>
+    <string name="student_year">Year 12</string>
+    <string name="student_initials">MP</string>
+    <string name="student_header_meta">Maya Patel • Year 12</string>
+    <string name="student_profile_bio">Year 12 • Exploring Govt &amp; Private Tracks</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_explore_desktop">Explore Sectors</string>
+    <string name="nav_roadmaps">Roadmaps</string>
+    <string name="nav_roadmaps_desktop">My Roadmaps</string>
+    <string name="nav_build">Build</string>
+    <string name="nav_build_desktop">Build New Goal</string>
+
+    <string name="dashboard_title">Your learning roadmap</string>
+    <string name="dashboard_subtitle">Stay on pace across your government and private career tracks.</string>
+    <string name="dashboard_continue">Continue</string>
+    <string name="dashboard_create_roadmap">Create Roadmap</string>
+    <string name="dashboard_study_this_week">Study this week</string>
+    <string name="dashboard_active_roadmaps">Active roadmaps</string>
+    <string name="dashboard_today_focus">Today\'s study focus</string>
+    <string name="dashboard_other_track">Other active track</string>
+    <string name="dashboard_new_goal">+ New Goal</string>
+
+    <string name="explore_title">Explore career paths</string>
+    <string name="explore_subtitle">Browse curated roadmaps across private industry and government services.</string>
+    <string name="explore_search_placeholder">Search civil services, robotics, policy...</string>
+    <string name="explore_all_sectors">All Sectors</string>
+    <string name="explore_government">Government</string>
+    <string name="explore_private">Private Sector</string>
+    <string name="explore_view_roadmap">View Roadmap</string>
+    <string name="explore_custom_prompt_title">Want a custom path?</string>
+    <string name="explore_custom_prompt_subtitle">Define your own goal and topics from scratch.</string>
+    <string name="explore_build_own">Build Own</string>
+
+    <string name="roadmap_detail_title">Roadmap &amp; Guidance</string>
+    <string name="roadmap_tab_syllabus">Syllabus</string>
+    <string name="roadmap_tab_guidance">Guidance</string>
+    <string name="roadmap_tab_resources">Resources</string>
+    <string name="roadmap_timeline">Timeline</string>
+    <string name="roadmap_pace">Pace</string>
+    <string name="roadmap_stages">Stages</string>
+    <string name="roadmap_customize">Customize</string>
+
+    <string name="builder_title">Create your roadmap</string>
+    <string name="builder_subtitle">Custom career &amp; learning plan</string>
+    <string name="builder_step">Step 1/1</string>
+    <string name="builder_goal_label">What is your future goal?</string>
+    <string name="builder_goal_placeholder">e.g., Central Banking Officer or Cloud Architect</string>
+    <string name="builder_goal_hint">Enter any role in private industry, government, or research</string>
+    <string name="builder_sector_label">Target sector</string>
+    <string name="builder_timeline_label">Target timeline</string>
+    <string name="builder_weekly_hours_label">Weekly study hours</string>
+    <string name="builder_topics_label">What do you want to learn?</string>
+    <string name="builder_topics_hint">Add subjects, exams, or practical skills to include in your roadmap.</string>
+    <string name="builder_topic_placeholder">Add a topic (e.g., Orbital Mechanics)</string>
+    <string name="builder_add_topic">Add</string>
+    <string name="builder_mentor_title">Include mentor guidance</string>
+    <string name="builder_mentor_subtitle">Auto-generate stage tips, book lists, and weekly pacing</string>
+    <string name="builder_generate_cta">Generate My Roadmap</string>
+    <string name="builder_generating_ai">Generating with AI…</string>
+    <string name="builder_retry">Try Again</string>
+
+    <string name="topic_guidance_title">Topic Guidance</string>
+    <string name="topic_what_you_learn">What you will learn</string>
+    <string name="topic_step_guidance">Step-by-step guidance</string>
+    <string name="topic_ai_coach_title">AI Study Coach</string>
+    <string name="topic_ai_coach_subtitle">Ask for explanations, practice questions, or exam tips</string>
+    <string name="topic_ai_coach_placeholder">Ask a question about this topic…</string>
+    <string name="topic_ai_coach_ask">Ask</string>
+    <string name="topic_ai_coach_thinking">Thinking through this topic…</string>
+    <string name="topic_ai_coach_chip_explain">Explain simply</string>
+    <string name="topic_ai_coach_chip_practice">Practice question</string>
+    <string name="topic_ai_coach_chip_exam">Exam answer tips</string>
+    <string name="topic_study_material">Study material</string>
+    <string name="topic_your_notes">Your study notes</string>
+    <string name="topic_notes_placeholder">Jot down key articles, formulas, or questions for revision...</string>
+    <string name="topic_mark_complete">Mark Topic Complete</string>
+    <string name="topic_completed">Topic Completed</string>
+
+    <string name="profile_title">Profile &amp; Milestones</string>
+    <string name="profile_subtitle">Learning history &amp; preferences</string>
+    <string name="profile_sector_progress">Sector progress</string>
+    <string name="profile_milestone_history">Milestone history</string>
+    <string name="profile_study_reminders">Study reminders</string>
+    <string name="profile_daily_reminder">Daily focus reminder</string>
+    <string name="profile_daily_reminder_sub">7:30 PM evening study check-in</string>
+    <string name="profile_weekly_digest">Weekly mentor digest</string>
+    <string name="profile_weekly_digest_sub">Sunday summary of pacing and exam dates</string>
+</resources>

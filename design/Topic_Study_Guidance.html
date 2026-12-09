@@ -1,0 +1,304 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topic Study Guidance — CompassEd</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7b6db861c5a8255e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'light-primary': '#00452A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B5E3F',
+        'light-on-primary-container': '#93D5AE',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#65292D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#813F43',
+        'light-on-tertiary-container': '#FFB3B6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#DBE5DC',
+        'light-on-surface-variant': '#404942',
+        'light-outline': '#707972',
+        'light-outline-variant': '#BFC9C0',
+        'dark-primary': '#93D5AE',
+        'dark-on-primary': '#003822',
+        'dark-primary-container': '#1B5E3F',
+        'dark-on-primary-container': '#93D5AE',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB3B5',
+        'dark-on-tertiary': '#561D22',
+        'dark-tertiary-container': '#813F43',
+        'dark-on-tertiary-container': '#FFB3B6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343532',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#404942',
+        'dark-on-surface-variant': '#BFC9C0',
+        'dark-outline': '#8A938B',
+        'dark-outline-variant': '#404942',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Instrument+Sans:wght@400;600&amp;family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col pb-24">
+
+    <!-- Contextual Detail Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../roadmap-detail-guidance/RoadmapDetailGuidance.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to roadmap" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Topic Guidance</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">TOPIC: SAS-2.4</span>
+        </div>
+      </div>
+      <button id="bookmark-btn" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Bookmark topic" aria-pressed="false" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bookmark</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Topic Hero Summary -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-md" class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-md">Stage 2 • Public Administration</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary tabular-nums">~4 hrs est.</span>
+        </div>
+        <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface text-balance">Public Finance &amp; State Budgeting</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Understand how state governments plan revenue, manage fiscal deficits, and allocate grants across public departments.</p>
+      </section>
+
+      <!-- What You Will Learn (Sub-concepts) -->
+      <section aria-label="Core concepts to master" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">What you will learn</h2>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" id="subtopic-count">1 / 3 done</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <label class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-md cursor-pointer">
+            <input type="checkbox" checked class="subtopic-check rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Revenue vs. Capital Receipts</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Tax devolution, non-tax revenue, and borrowing limits</span>
+            </div>
+          </label>
+
+          <label class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-md cursor-pointer">
+            <input type="checkbox" class="subtopic-check rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">State Budget Cycle &amp; CAG Audit</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Demand for grants, appropriation bill, and oversight</span>
+            </div>
+          </label>
+
+          <label class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-md cursor-pointer">
+            <input type="checkbox" class="subtopic-check rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+            <div class="flex-1 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Finance Commission Grants</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Horizontal &amp; vertical devolution formulas</span>
+            </div>
+          </label>
+        </div>
+      </section>
+
+      <!-- Step-by-Step Mentor Guidance -->
+      <section aria-label="Step-by-step study guidance" class="p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">lightbulb</span>
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Step-by-step guidance</h2>
+        </div>
+
+        <ol class="flex flex-col gap-gutter-md">
+          <li class="flex items-start gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm w-6 h-6 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">1</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Start with constitutional articles</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Review Articles 202–207 first so budget terminology is grounded in law.</span>
+            </div>
+          </li>
+
+          <li class="flex items-start gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm w-6 h-6 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">2</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Compare a real state budget brief</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Note the fiscal deficit target as a percentage of GSDP for your home state.</span>
+            </div>
+          </li>
+
+          <li class="flex items-start gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm w-6 h-6 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">3</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Write one timed 200-word answer</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Explain how Finance Commission grants support local municipal bodies.</span>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Recommended Study Material -->
+      <section aria-label="Recommended material" class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Study material</h2>
+        <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">State Finance &amp; FRBM Act Summary</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">PRS Legislative Research • 18-page PDF</span>
+          </div>
+          <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">menu_book</span>
+        </div>
+      </section>
+
+      <!-- Personal Study Note -->
+      <section aria-label="Personal study note" class="flex flex-col gap-gutter-xs">
+        <label for="study-note" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Your study notes</label>
+        <textarea id="study-note" rows="3" placeholder="Jot down key articles, formulas, or questions for revision..." class="w-full px-gutter-lg py-gutter-md rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom Action Bar -->
+    <footer class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-gutter-md">
+      <button id="complete-topic-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-DEFAULT bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg" id="complete-topic-label">Mark Topic Complete</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const checks = document.querySelectorAll('.subtopic-check');
+      const countEl = document.getElementById('subtopic-count');
+
+      function updateCount() {
+        const done = Array.from(checks).filter((c) => c.checked).length;
+        countEl.textContent = `${done} / ${checks.length} done`;
+      }
+      checks.forEach((c) => c.addEventListener('change', updateCount));
+
+      const bookmarkBtn = document.getElementById('bookmark-btn');
+      bookmarkBtn.addEventListener('click', () => {
+        const pressed = bookmarkBtn.getAttribute('aria-pressed') === 'true';
+        bookmarkBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        bookmarkBtn.classList.toggle('text-light-secondary', !pressed);
+        bookmarkBtn.classList.toggle('text-light-on-surface-variant', pressed);
+      });
+
+      const completeBtn = document.getElementById('complete-topic-btn');
+      const completeLabel = document.getElementById('complete-topic-label');
+      let completed = false;
+      completeBtn.addEventListener('click', () => {
+        completed = !completed;
+        completeLabel.textContent = completed ? 'Topic Completed' : 'Mark Topic Complete';
+        completeBtn.classList.toggle('bg-light-primary-container', completed);
+        completeBtn.classList.toggle('bg-light-primary', !completed);
+      });
+    })();
+  </script>
+
+
+</body></html>
